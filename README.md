@@ -30,6 +30,18 @@
 
 ---
 
+## 实机演示视频
+
+<div align="center">
+
+[![沙洛克 实机演示预览（点击观看完整 1080p60 有声视频）](PublishRes/GameplayPreview.webp)](https://www.taptap.cn/video/5314269)
+
+**完整 1080p60 有声视频（1分33秒）**：[TapTap 在线观看](https://www.taptap.cn/video/5314269) · [GitHub Release 下载 MP4 原片](https://github.com/fpgames/fp-sanlock/releases/download/v1.1.0/fp-sanlock-gameplay.mp4)
+
+</div>
+
+---
+
 ## 实机画面
 
 | 充满 Bug 的房间探索 | 神奇相机框选与复制地形 |
